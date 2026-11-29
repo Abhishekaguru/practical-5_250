@@ -1,8 +1,17 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+namespace LAB_5
 {
-  "solution": {
-    "path": "..\\source\\repos\\practical-5-250\\practical-5-250.slnx",
-    "projects": [
-      "practical-5-250\\practical-5-250.csproj"
-    ]
-  }
+    public partial class Login : System.Web.UI.Page
+    {
+        protected void Page_Load(object sender, EventArgs e)
+        {
+
+        }
+    }
 }
